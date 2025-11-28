@@ -44,3 +44,10 @@ class TestGame:
         result = new_game.is_valid('')
 
         assert result is False
+
+    def test_unknwon_word_is_invalid(self):
+        new_game = Game()
+        new_game.grid = list('KWIENFUQW') # Force the grid to test case:
+        assert new_game.is_valid('FEUN') is False
+
+    
